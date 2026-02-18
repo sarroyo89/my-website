@@ -1,0 +1,40 @@
+    /* Esto afecta a todo el cuerpo de la página */
+body {
+    background-color: #222; /* Fondo gris oscuro */
+    color: white; /* Texto blanco */
+    font-family: Arial, sans-serif; /* Tipo de letra */
+    text-align: center; /* Todo centrado */
+    padding-top: 50px;
+}
+
+/* Esto solo afecta al título principal */
+h1 {
+    color: #4CAF50; /* Un verde bonito */
+    font-size: 3rem;
+}
+
+/* Esto le da estilo al botón */
+button {
+    background-color: #008CBA; /* Azul */
+    color: white;
+    padding: 15px 32px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a manita */
+    margin-top: -5px;
+}
+
+/* Esto cambia el botón cuando pasas el mouse por encima */
+button:hover {
+    background-color: #005f7f; /* Azul más oscuro */
+}
+
+/* Estilos para las imágenes */
+img {
+    max-width: 100%; /* Evita que la imagen se salga de la pantalla */
+    width: 300px; /* Tamaño fijo, puedes cambiar este número */
+    border-radius: 15px; /* Bordes redondeados para que se vea moderna */
+    margin-top: 20px; /* Espacio arriba de la imagen */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5); /* Una sombra elegante */
+}
